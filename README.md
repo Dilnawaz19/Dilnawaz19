@@ -1,4 +1,4 @@
-### 👋 About Me:
+### 💫 About Me:
 
 I'm a Data & MIS Analyst with 2+ years of experience in operational reporting, BI dashboarding, and SQL analytics, holding a B.Sc. in Data Science from ILEAD, Kolkata (9.07 CGPA). Currently at **Kaligodam** (Bara Bazar, Kolkata), I consolidate ERP data and track Sales-to-Production Variance and Outlet Sales Variance for leadership. Previously at **RK Studio**, I built interactive Looker Studio and Power BI dashboards and automated weekly/monthly MIS pipelines with BigQuery and Looker—cutting manual reporting effort by 40%. I've also delivered end-to-end work like the Karigar Performance Dashboard (+45% TAT compliance) and Sales Insight Dashboard (+18% quarterly profitability), alongside ML projects such as a Crop Recommendation System (99.32% test accuracy).
 
