@@ -25,5 +25,5 @@ I'm a Data & MIS Analyst with 2+ years of experience in operational reporting, B
 
 ### 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-actual-username&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-actual-username&layout=compact&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dilnawaz-ahmed&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dilnawaz-ahmed&layout=compact&theme=dark)
